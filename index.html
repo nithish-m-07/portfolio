@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithish | Portfolio</title>
+A
+  <style>
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+      font-family: Arial, sans-serif; 
+    }
+
+    body { 
+      line-height: 1.6; 
+      background: #f4f6f8; 
+      color: #333; 
+    }
+
+    header { 
+      background: #0a192f; 
+      color: #fff; 
+      padding: 40px 20px; 
+      text-align: center; 
+    }
+
+    header h1 { font-size: 2.5rem; }
+
+    header p { 
+      margin-top: 10px; 
+      color: #ccd6f6; 
+    }
+
+    nav { margin-top: 20px; }
+
+    nav a { 
+      color: #64ffda; 
+      margin: 0 15px; 
+      text-decoration: none; 
+      font-weight: bold; 
+    }
+
+    section { 
+      padding: 50px 20px; 
+      max-width: 1100px; 
+      margin: auto; 
+    }
+
+    h2 { 
+      text-align: center; 
+      margin-bottom: 30px; 
+      color: #0a192f; 
+    }
+
+    .about, .skills, .projects, .contact { 
+      background: #fff; 
+      margin-bottom: 30px; 
+      border-radius: 8px; 
+      padding: 30px; 
+    }
+
+    .skills ul { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+      gap: 15px; 
+      list-style: none; 
+    }
+
+    .skills li { 
+      background: #e6f1ff; 
+      padding: 10px; 
+      text-align: center; 
+      border-radius: 5px; 
+    }
+
+    .projects .card { 
+      background: #f4f6f8; 
+      padding: 20px; 
+      border-radius: 8px; 
+      margin-bottom: 15px; 
+    }
+
+    .contact p { 
+      text-align: center; 
+      margin: 10px 0; 
+    }
+
+    /* Email Link Style */
+    .contact a {
+      color: #0a192f;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer { 
+      text-align: center; 
+      padding: 20px; 
+      background: #0a192f; 
+      color: #ccd6f6; 
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav a { display: block; margin: 10px 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Nithish</h1>
+    <p>AI & Data Science Undergraduate | Aspiring Full Stack Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am Nithish, a B.Tech student in Artificial Intelligence and Data Science at
+      Bannari Amman Institute of Technology. I am passionate about building
+      responsive web applications, learning full stack development, and applying
+      AI concepts to real-world problems.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5 & CSS3</li>
+      <li>JavaScript (Basics)</li>
+      <li>Python</li>
+      <li>Data Structures</li>
+      <li>SQL</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p>Responsive personal portfolio built using HTML and CSS.</p>
+    </div>
+
+    <div class="card">
+      <h3>Student Management System (Planned)</h3>
+      <p>Full stack project to manage student data using frontend and backend technologies.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+
+    <p>
+      Email: 
+      <a href="mailto:nithish@email.com?subject=Portfolio%20Contact">
+        nithish@email.com
+      </a>
+    </p>
+
+    <p>LinkedIn:
+        <a href="linkdin.com">linkedin.com</a>
+    </p>
+    <p>GitHub: github.com/nithish</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Nithish. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
